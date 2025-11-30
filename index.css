@@ -43,7 +43,7 @@ body{
     margin-bottom: 40px;
     margin-left: 20px;
 }
-.btn-start{
+.btn-started{
     padding: 15px 40px;
     font-size: 18px;
     font-weight: 700;
@@ -90,6 +90,7 @@ body{
     gap: 20px;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
+    padding-top:15px
 }
 .carouse-grid .card{
     min-width: 260px;

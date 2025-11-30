@@ -14,7 +14,6 @@
         
         <div class="header-top">
             <h3 class="page-title">Tạo bộ card</h3>
-            <button class="btn-create-top">Tạo</button>
         </div>
 
         <div class="set-info">
@@ -24,37 +23,42 @@
                 <label>MÔ TẢ</label>
                 <input type="text" class="deck-desc" placeholder="Thêm mô tả cho bộ thẻ này...">
             </div>
+            <div class="cover-box">
+                <label>Ảnh bìa</label>
+                <div class="cover-upload-area" id="cover-upload">
+                    <div class="upload-placeholder">
+                        <i class="fa-regular fa-image"></i>
+                        <span>Tải ảnh bìa lên</span>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <div class="card-list">
             
             <div class="card-item">
                 <div class="card-header">
-                    <span class="card-number">1</span>
+                    <span class="card-number">Thẻ 1</span>
                     <button class="btn-trash"><i class="fa-solid fa-trash"></i></button>
                 </div>
                 
                 <div class="card-body">
                     <div class="input-group">
-                        <input type="text" placeholder=" ">
+                        <input type="text" placeholder=" " class="input-term">
                         <label>THUẬT NGỮ</label>
                         <span class="focus-line"></span>
                     </div>
                     <div class="input-group">
-                        <input type="text" placeholder=" ">
+                        <input type="text" placeholder=" " class="input-def">
                         <label>ĐỊNH NGHĨA</label>
                         <span class="focus-line"></span>
-                    </div>
-                    <div class="image-box">
-                        <i class="fa-regular fa-image"></i>
-                        <span>ẢNH</span>
                     </div>
                 </div>
             </div>
 
             <div class="card-item">
                 <div class="card-header">
-                    <span class="card-number">2</span>
+                    <span class="card-number">Thẻ 2</span>
                     <button class="btn-trash"><i class="fa-solid fa-trash"></i></button>
                 </div>
                 <div class="card-body">
@@ -68,10 +72,7 @@
                         <label>ĐỊNH NGHĨA</label>
                         <span class="focus-line"></span>
                     </div>
-                    <div class="image-box">
-                        <i class="fa-regular fa-image"></i>
-                        <span>ẢNH</span>
-                    </div>
+                   
                 </div>
             </div>
 
@@ -83,6 +84,10 @@
         </div>
     
     </div>
-    <script src="/assets/js/header-loader.js"></script>
+    <script src="../../js/data.js"></script>
+    
+    <script src="../../js/create.js"></script>
+    
+    <script src="../../js/header-loader.js"></script>
 </body>
 </html>

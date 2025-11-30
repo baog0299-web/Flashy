@@ -115,3 +115,28 @@ body{
     transform: scale(1.1);     /* Phóng to nhẹ */
     box-shadow: 0 0 15px rgba(255, 217, 61, 0.4); /* Phát sáng */
 }
+/* Bổ sung vào .flashcard */
+.flashcard {
+    /* ... giữ nguyên các dòng cũ ... */
+    position: relative; /* Bắt buộc */
+    transform-style: preserve-3d; /* Giữ không gian 3D cho các mặt con */
+    transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); /* Hiệu ứng mượt */
+}
+
+/* Class này do JS thêm vào để lật */
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+/* Bổ sung vào .main-wrapper hoặc thẻ cha chứa flashcard */
+.main-wrapper {
+    /* ... giữ nguyên các dòng cũ ... */
+    perspective: 1000px; /* Tạo chiều sâu 3D */
+}
+
+/* Sửa lại .card-face */
+.card-face {
+    /* ... giữ nguyên các dòng cũ ... */
+    position: absolute; /* Bắt buộc để 2 mặt chồng lên nhau */
+    top: 0; left: 0;    /* Căn khớp với thẻ cha */
+}
