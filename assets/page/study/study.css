@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0a101f;
+    font-family: 'Segoe UI', sans-serif;
+}
+.main-wrapper{
+    width: 100%;
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    position: relative;
+    overflow: hidden;
+}
+.flashcard{
+    width: 100%;
+    max-width: 12   00px;
+    height: 400px;
+    cursor: pointer;   
+}
+.card-face{
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background-color: #2E3A59;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    border: 2px solid rgba(253, 230, 138, 1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    border-radius: 12px;
+}
+.card-top-bar{
+    top: 20px;
+    right: 60px;
+    position: absolute;
+    z-index: 10;
+    color: #FFD93D;
+    font-size: 24px;
+}
+.save-favorite{
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    color: #FFD93D;
+    font-size: 24px;
+    transition:0.2s;
+}
+.save-favorite:hover{
+    transform: scale(1.2);
+}
+.card-front{
+    z-index:2;
+}
+.card-back{
+
+    transform: rotateY(180deg); /* Xoay sẵn 180 độ để úp vào lưng mặt trước */
+    background-color: #2E3A59;
+    
+    /* Thêm viền vàng để người dùng biết đây là mặt sau (Đáp án) */
+    border: 2px solid #FFD93D; 
+    box-shadow: 0 0 20px rgba(255, 217, 61, 0.1); /* Phát sáng nhẹ màu vàng */
+}
+.card-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 140px;
+    margin: auto;
+    color: #FFD93D;
+}
+.control-bar{
+    height: 80px;
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.center-bar{
+    display: flex;
+    gap:50px
+}
+.btn-prev, .btn-next {
+    width: 60px;       
+    height: 45px;      
+    
+    background-color: #2E3A59; 
+    color: #FFFFFF;            
+    
+    border: none;
+    border-radius: 30px; 
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    
+    /* Căn giữa icon mũi tên trong nút */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+/* Hiệu ứng khi di chuột vào */
+.btn-prev:hover, .btn-next:hover {
+    background-color: #FFD93D; /* Đổi sang màu vàng */
+    color: #16213E;            /* Icon đổi màu tối */
+    transform: scale(1.1);     /* Phóng to nhẹ */
+    box-shadow: 0 0 15px rgba(255, 217, 61, 0.4); /* Phát sáng */
+}

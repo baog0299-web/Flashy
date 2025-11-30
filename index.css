@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background-color: #0a101f;
+}
+.banner{
+    
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #16213E 0%, #0a101f 100%);
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border:1px solid rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+.banner-content{
+    flex:1;
+    padding-right: 40px;
+    z-index: 1;
+}
+.banner-content h1{
+    font-size: 64px;
+    font-weight: 800px;
+    color: #FFD93D;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 0 4px 10px rgba(255, 217, 61, 0.3);
+    text-align: center;
+}
+.banner-content p{
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+.btn-start{
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #FFD93D; 
+    color: #16213E;            
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 217, 61, 0.3);
+    margin-left:200px;
+    text-decoration: none;
+}
+.banner-image{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.banner-image img{
+    width: 400px;
+    height: auto;
+    border-radius: 12px;   
+}
+.features{
+    margin:60px auto;
+    color: #FFD93D;
+    max-width: 900px;
+    font-size: 28px;
+    text-align: center;
+    padding: 0 20px;
+}
+.carousel-container{
+    max-width: 1280px;
+    margin: 20px auto 40px;
+    padding: 0 20px;
+    
+}
+.carousel-wrapper{
+    display: flex;
+    justify-content: center;
+    overflow-x:auto;
+    padding-bottom: 20px;
+    gap: 20px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+.carouse-grid .card{
+    min-width: 260px;
+    max-width: 260px;
+    height: 180px;
+    display:flex;
+    flex-direction: column;
+}
+.card:hover{
+    transform: translate(-5px);
+
+}
+.card-img{
+    height:150px;
+    width: 150px;
+    
+}
+.card-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card-content{
+    padding: 15px;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.card-info h2{
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+.card-info p{
+    font-size: 10px;
+    flex: 1;
+    min-width: 0;
+}
+.card-button .btn-started{
+    margin: 0;
+    padding: 14px;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo bộ thẻ - Flashy</title>
+    <link rel="stylesheet" href="create.css">
+    <link rel="stylesheet" href="/assets/header/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="create-container">
+        
+        <div class="header-top">
+            <h3 class="page-title">Tạo bộ card</h3>
+            <button class="btn-create-top">Tạo</button>
+        </div>
+
+        <div class="set-info">
+            <input type="text" class="deck-title" placeholder="Nhập tiêu đề, ví dụ: Sinh học lớp 12">
+            
+            <div class="desc-box">
+                <label>MÔ TẢ</label>
+                <input type="text" class="deck-desc" placeholder="Thêm mô tả cho bộ thẻ này...">
+            </div>
+        </div>
+
+        <div class="card-list">
+            
+            <div class="card-item">
+                <div class="card-header">
+                    <span class="card-number">1</span>
+                    <button class="btn-trash"><i class="fa-solid fa-trash"></i></button>
+                </div>
+                
+                <div class="card-body">
+                    <div class="input-group">
+                        <input type="text" placeholder=" ">
+                        <label>THUẬT NGỮ</label>
+                        <span class="focus-line"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder=" ">
+                        <label>ĐỊNH NGHĨA</label>
+                        <span class="focus-line"></span>
+                    </div>
+                    <div class="image-box">
+                        <i class="fa-regular fa-image"></i>
+                        <span>ẢNH</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <div class="card-header">
+                    <span class="card-number">2</span>
+                    <button class="btn-trash"><i class="fa-solid fa-trash"></i></button>
+                </div>
+                <div class="card-body">
+                    <div class="input-group">
+                        <input type="text" placeholder=" ">
+                        <label>THUẬT NGỮ</label>
+                        <span class="focus-line"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder=" ">
+                        <label>ĐỊNH NGHĨA</label>
+                        <span class="focus-line"></span>
+                    </div>
+                    <div class="image-box">
+                        <i class="fa-regular fa-image"></i>
+                        <span>ẢNH</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-actions">
+            <button class="btn-add-card">+ Thêm thẻ mới</button>
+            <button class="btn-create-large">Tạo</button>
+        </div>
+    
+    </div>
+    <script src="/assets/js/header-loader.js"></script>
+</body>
+</html>
