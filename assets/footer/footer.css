@@ -97,10 +97,3 @@
     opacity: 0.6;
 }
 
-/* Responsive cho điện thoại */
-@media (max-width: 600px) {
-    .footer-container {
-        flex-direction: column; /* Xếp dọc trên mobile */
-        gap: 40px;
-    }
-}
