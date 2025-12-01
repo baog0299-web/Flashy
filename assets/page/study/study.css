@@ -108,19 +108,19 @@ body{
     align-items: center; */
 }
 
-/* Hiệu ứng khi di chuột vào */
+
 .btn-prev:hover, .btn-next:hover {
-    background-color: #FFD93D; /* Đổi sang màu vàng */
-    color: #16213E;            /* Icon đổi màu tối */
-    transform: scale(1.1);     /* Phóng to nhẹ */
-    box-shadow: 0 0 15px rgba(255, 217, 61, 0.4); /* Phát sáng */
+    background-color: #FFD93D; 
+    color: #16213E;           
+    transform: scale(1.1);     
+    box-shadow: 0 0 15px rgba(255, 217, 61, 0.4); 
 }
-/* Bổ sung vào .flashcard */
+
 .flashcard {
-    /* ... giữ nguyên các dòng cũ ... */
-    position: relative; /* Bắt buộc */
-    transform-style: preserve-3d; /* Giữ không gian 3D cho các mặt con */
-    transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); /* Hiệu ứng mượt */
+   
+    position: relative; 
+    transform-style: preserve-3d; 
+    transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); 
 }
 
 /* Class này do JS thêm vào để lật */
@@ -134,9 +134,9 @@ body{
     perspective: 1000px; /* Tạo chiều sâu 3D */
 }
 
-/* Sửa lại .card-face */
+
 .card-face {
-    /* ... giữ nguyên các dòng cũ ... */
-    position: absolute; /* Bắt buộc để 2 mặt chồng lên nhau */
-    top: 0; left: 0;    /* Căn khớp với thẻ cha */
+   
+    position: absolute; 
+    top: 0; left: 0;    
 }

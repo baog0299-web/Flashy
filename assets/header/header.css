@@ -79,3 +79,75 @@
     font-size: 24px;
     font-weight: 600;
 }
+/* --- SEARCH DROPDOWN (KẾT QUẢ TÌM KIẾM) --- */
+
+/* Đảm bảo form tìm kiếm có position relative để dropdown bám theo nó */
+.header-search-bar form {
+    position: relative; 
+}
+
+/* Khung chứa kết quả */
+.search-dropdown {
+    position: absolute;
+    top: 110%; /* Cách ô input một chút */
+    left: 0;
+    width: 100%;
+    background-color: #16213E; /* Nền xanh tối */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    z-index: 9999; /* Luôn nổi lên trên cùng */
+    
+    max-height: 300px; /* Giới hạn chiều cao */
+    overflow-y: auto;  /* Nếu dài quá thì cuộn dọc */
+    
+    display: none; /* Mặc định ẩn */
+}
+
+/* Từng dòng kết quả */
+.search-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.search-item:last-child {
+    border-bottom: none;
+}
+
+/* Hiệu ứng khi di chuột vào kết quả */
+.search-item:hover {
+    background-color: #2E3A59; /* Sáng hơn chút */
+}
+
+/* Tên bộ thẻ */
+.search-item .deck-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+.search-item:hover .deck-name {
+    color: #FFD93D; /* Hover thì chữ vàng */
+}
+
+/* Số lượng thẻ nhỏ bên cạnh */
+.search-item .deck-count {
+    font-size: 12px;
+    color: #8F9BB3;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Thông báo không tìm thấy */
+.search-no-result {
+    padding: 15px;
+    color: #8F9BB3;
+    font-style: italic;
+    text-align: center;
+    font-size: 14px;
+}

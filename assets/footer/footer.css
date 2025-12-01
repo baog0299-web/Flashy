@@ -1,0 +1,106 @@
+
+
+.footer {
+    background-color: #16213E; 
+    padding: 50px 0 20px;      
+    margin-top: 40px;         
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: #A0AEC0;            
+    font-size: 14px;          
+}
+
+.footer-container {
+    max-width: 900px;
+    margin: 0 auto;            
+    padding: 0 20px;
+    
+    display: flex;             
+    justify-content: space-between; 
+    flex-wrap: wrap;           
+    gap: 30px;
+}
+
+.brand-col {
+    flex: 1 1 250px; 
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #FFD93D;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+
+.footer-col h4 {
+    color: #FFFFFF;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #A0AEC0;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #FFD93D; 
+    padding-left: 3px; 
+}
+
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a {
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #FFD93D;
+    color: #16213E;
+    transform: translateY(-3px);
+}
+
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column; /* Xếp dọc trên mobile */
+        gap: 40px;
+    }
+}
