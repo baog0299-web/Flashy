@@ -70,7 +70,7 @@
     margin-bottom: 8px;
     color: #8F9BB3
 }
-.card-info h3{
+.card-info h2{
     font-size: 24px;
     font-weight: 700;
     color: #FFD93D; 
@@ -87,13 +87,14 @@
     background-color: #FFD93D;
     color: #16213E;
     border: none;
-    padding-right: 8px;
+    padding: 8px;
+    padding: auto;
     box-sizing: border-box;
     display: flex;
     align-items: center;
     gap: 8px;
     cursor:pointer;
-    margin-right:16px;
+    /* margin-right:16px; */
     border-radius: 8px;
     font-size: 16px;
 }
